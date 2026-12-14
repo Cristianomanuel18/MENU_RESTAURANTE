@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADM — Menu Digital</title><link rel="stylesheet" href="/static/css/estilo.css"><link rel="stylesheet" href="/static/css/admin.css"></head>
+<body class="admin-body">
+<header class="topo"><div class="marca"><div><h1>Administração</h1><p>Gestão simples do menu</p></div></div><a class="link-admin" href="/">Ver menu</a></header>
+<main class="admin-container">
+  <nav class="abas"><button class="aba ativa" data-aba="produtos">Produtos</button><button class="aba" data-aba="empresa">Empresa</button></nav>
+  <section id="aba-produtos" class="painel">
+    <div class="painel-titulo"><div><h2>Produtos</h2><p>Crie, edite ou elimine produtos do menu.</p></div><button id="novoProduto" class="btn btn-azul">+ Criar produto</button></div>
+    <div id="listaProdutos" class="lista-admin"></div>
+  </section>
+  <section id="aba-empresa" class="painel escondido">
+    <h2>Dados da empresa</h2><p>O nome e o logótipo aparecem no menu do cliente.</p>
+    <form id="formEmpresa" class="formulario">
+      <label>Nome da empresa<input id="empresaNome" name="nome" required placeholder="Nome do restaurante"></label>
+      <label>Logótipo da empresa<input id="empresaLogo" name="logotipo" type="file" accept="image/*"><small>Escolha uma imagem do computador ou telefone.</small></label>
+      <img id="previewEmpresa" class="preview-logo" alt="Pré-visualização" hidden>
+      <button class="btn btn-azul" type="submit">GUARDAR</button>
+    </form>
+  </section>
+</main>
+<div id="modal" class="modal escondido"><div class="modal-cartao">
+  <div class="modal-topo"><h2 id="tituloModal">Criar produto</h2><button id="fecharModal" class="fechar" type="button">×</button></div>
+  <form id="formProduto" class="formulario">
+    <input type="hidden" id="produtoId">
+    <label>Nome do produto<input id="produtoNome" required placeholder="Ex.: Frango grelhado"></label>
+    <label>Categoria<input id="produtoCategoria" required list="categoriasLista" placeholder="Ex.: Pratos, Bebidas, Sobremesas"><datalist id="categoriasLista"></datalist></label>
+    <label>Preço (Kz)<input id="produtoPreco" type="number" min="0" step="1" required placeholder="Ex.: 2500"></label>
+    <label>Imagem do produto<input id="produtoImagem" type="file" accept="image/*"><small id="avisoImagem">Selecione uma imagem do dispositivo.</small></label>
+    <img id="previewProduto" class="preview-produto escondido" alt="Pré-visualização">
+    <button class="btn btn-azul btn-largo" type="submit">GUARDAR PRODUTO</button>
+  </form>
+</div></div>
+<div id="mensagem" class="mensagem" role="status"></div>
+<script src="/static/js/admin.js"></script>
+</body></html>
