@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu Digital</title>
+  <link rel="stylesheet" href="/static/css/estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="marca">
+    <img id="logo" alt="Logótipo" hidden>
+    <div>
+      <h1 id="nomeEmpresa">Menu Digital</h1>
+      <p>Escolha os seus favoritos</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h2>O nosso menu</h2>
+    <div id="categorias" class="categorias"></div>
+    <div id="produtos" class="grelha"></div>
+  </section>
+
+  <aside class="carrinho">
+    <div class="carrinho-topo">
+      <h2>O meu pedido</h2>
+      <span id="contador">0 itens</span>
+    </div>
+
+    <div id="itensCarrinho">
+      <p class="vazio">Ainda não selecionou produtos.</p>
+    </div>
+
+    <div class="total">
+      <span>Total</span>
+      <strong id="total">0 Kz</strong>
+    </div>
+
+    <button id="pronto" class="btn btn-vermelho btn-largo">PRONTO</button>
+  </aside>
+</main>
+
+<section id="folha" class="folha escondido">
+  <div class="folha-cartao">
+    <button id="voltar" class="voltar">← Voltar ao menu</button>
+
+    <div class="folha-marca">
+      <img id="logoFolha" alt="" hidden>
+      <h2 id="empresaFolha">Restaurante</h2>
+    </div>
+
+    <h1>O MEU PEDIDO</h1>
+    <p class="subtitulo">Apresente este ecrã ao garçom</p>
+
+    <div id="resumo"></div>
+
+    <div class="total total-folha">
+      <span>TOTAL</span>
+      <strong id="totalFolha">0 Kz</strong>
+    </div>
+
+    <div class="estado">✓ PEDIDO PRONTO PARA MOSTRAR</div>
+  </div>
+</section>
+
+<script src="/static/js/menu.js"></script>
+</body>
+</html>
